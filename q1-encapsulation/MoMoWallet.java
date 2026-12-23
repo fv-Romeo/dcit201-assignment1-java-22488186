@@ -19,4 +19,15 @@ public class MoMoWallet {
         }
         this.pin = pin;
     }
+
+    public boolean deposit(double amount) {
+        if(amount > 0) {
+            transactionCount += 1;
+            balance += amount;
+            return true;
+        }
+        else {
+            return false;
+        }
+    }
 }
