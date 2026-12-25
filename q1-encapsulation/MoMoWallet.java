@@ -67,4 +67,25 @@ public class MoMoWallet {
             return false;
         }
     }
+
+    public String getOwnerName(){
+        return ownerName;
+    }
+
+    public String getPhoneNumber(){
+        return phoneNumber;    
+    }
+
+    public double getBalance(){
+        return balance;
+    }
+
+    public int getTransactionCount(){
+        return transactionCount;
+    }
+
+    public String getMaskedPhone(){
+        return phoneNumber.substring(0,3) + "****" + phoneNumber.substring(7,10);
+    }
+    
 }
