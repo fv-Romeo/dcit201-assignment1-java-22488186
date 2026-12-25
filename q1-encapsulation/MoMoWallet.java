@@ -57,4 +57,14 @@ public class MoMoWallet {
             }     
         }
     }
+
+    public boolean changePin(String oldPin, String newPin) {
+        if (this.pin.equals(oldPin) && newPin != null && newPin.matches("[0-9]\\d{3}")) {
+            this.pin = newPin;
+            return true;
+        }
+        else {
+            return false;
+        }
+    }
 }
