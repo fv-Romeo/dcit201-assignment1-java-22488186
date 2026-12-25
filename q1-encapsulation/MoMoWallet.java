@@ -32,7 +32,7 @@ public class MoMoWallet {
     }
 
     public boolean withdraw(double amount, String pin) {
-        if (!pin.equals(this.pin) || amount <= 0 || amount > balance || withdrawnToday + amount > DAILY_LIMIT) {
+        if (!this.pin.equals(pin) || amount <= 0 || amount > balance || withdrawnToday + amount > DAILY_LIMIT) {
             return false;
         }
         else {
@@ -40,6 +40,21 @@ public class MoMoWallet {
             transactionCount += 1;
             withdrawnToday += amount;
             return true;
+        }
+    }
+
+    public boolean transfer(MoMoWallet to, double amount, String pin) {
+        if (to == null || to == this) {
+            return false;
+        }
+        else {
+            if (this.withdraw(amount, pin)) {
+                to.deposit(amount);
+                return true;
+            } 
+            else{
+                return false;
+            }     
         }
     }
 }
