@@ -26,4 +26,9 @@ public class Employee {
     public String getRole() {
         return "Salaried";
     }
+
+    @Override
+    public String toString() {
+        return String.format("Staff Id: %s | Staff Name: %s | Role: %s | Staff Pay: %.2f", getStaffId(), getName(), getRole(), calculatePay());    
+    }    
 }
