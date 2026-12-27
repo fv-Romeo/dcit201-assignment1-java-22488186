@@ -28,4 +28,5 @@ public class Vehicle {
         return String.format("Reg: %s | Capacity: %s", getRegistrationNumber(), getCapacity());
     }
     
+    
 }
