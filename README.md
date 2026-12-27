@@ -28,11 +28,32 @@ Mike Johnson (050****838): GHS 5004.00
 Queen Nelson (024****524): GHS 7.00
 
 # Answers to README questions
+# Question 1
 The class has no setBalance() method because, if included individuals would have the ability to alter account balances without having to go through the conditions that are made for all the other methods that alter the account balance.
 
 There is no getPin() method because it might provide attackers with the ability to get the pin of individuals illegally.
 
 Balance is not made public for personal security reasons for wallet holders.
+
+# Question 2
+-Vehicle
+|-Trotro
+|-Taxi
+|-IntercityBus
+|-------|
+|-----VipBus
+
+Compiler error
+```
+
+Taxi.java:31: error: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
+    public String getRegistrationNumber(){
+                  ^
+  overridden method is final
+1 error
+```
+
+The compiler is basically saying that a final method has been created already with the same name hence another one cannot be created to override it
 
 # AI usage
 I used AI to explain concepts and error messages, it gave some hints and unrelated examples, it also reviewed my code froms screenshots and pointed out what to fix.
