@@ -19,8 +19,6 @@ public class Trotro extends Vehicle {
 
     @Override
     public String getDetails(){
-        return String.format("Reg: %s | Capacity: %s | Route: %s", getRegistrationNumber(), getCapacity(), getRoute());
-    }
-
-    
+        return super.getDetails() + String.format(" | Route: %s", getRoute());
+    } 
 }
