@@ -55,5 +55,9 @@ Taxi.java:31: error: getRegistrationNumber() in Taxi cannot override getRegistra
 
 The compiler is basically saying that a final method has been created already with the same name hence another one cannot be created to override it
 
+# Question 3
+Compile-time is where Java picks a method while compiling, based on the arguments. Run-time is where the choice depends on the actual object while the program runs. Find one of each in your code.
+Each prints the correct role because each employee is declared with its type during creation and has the right methods to override and provide the correct answer.
+
 # AI usage
 I used AI to explain concepts and error messages, it gave some hints and unrelated examples, it also reviewed my code froms screenshots and pointed out what to fix.
